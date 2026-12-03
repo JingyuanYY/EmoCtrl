@@ -8,6 +8,7 @@ This is the official implementation of paper "EmoCtrl: Controllable Emotional Im
 
 
 [![arXiv](https://img.shields.io/badge/arXiv-2512.22437-b31b1b.svg)](https://arxiv.org/abs/2512.22437)
+[![EmoCtrl weights on ModelScope](https://img.shields.io/badge/ModelScope-Weights-blue.svg)](https://modelscope.cn/models/lokwaibun/EmoCtrl)
 
 <p align="left">
 <img src="docs/teaser.png" width="1200px"/>  
@@ -18,7 +19,7 @@ Fig 1. Controllable Emotional Image Content Generation with EmoCtrl. Given a con
 
 ## Preliminary
 
-Download the pre-trained weights required for the program to run.
+Download the [pre-trained EmoCtrl weights from ModelScope](https://modelscope.cn/models/lokwaibun/EmoCtrl). You will also need the following base models.
 
 Qwen3-0.6B: [Qwen3-0.6B · 模型库](https://www.modelscope.cn/models/Qwen/Qwen3-0.6B/summary)
 
@@ -191,20 +192,11 @@ Table 3. Ablation of EmoCtrl. Baseline is the original Stable Diffusion. v<sub>t
 If you find this work useful, please kindly cite our paper:
 
 ```tex
-@misc{yang2026emoctrlcontrollableemotionalimage,
-      title={EmoCtrl: Controllable Emotional Image Content Generation}, 
-      author={Jingyuan Yang and Weibin Luo and Hui Huang},
-      year={2026},
-      eprint={2512.22437},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2512.22437}, 
+@inproceedings{emoctrl,
+    title={Emoctrl: Controllable emotional image content generation},
+    author={Yang, Jingyuan and Luo, Weibin and Huang, Hui},
+    booktitle={ACMMM},
+    pages={13203--13212},
+    year={2026}
 }
 ```
-
-
-
-
-
-
-
